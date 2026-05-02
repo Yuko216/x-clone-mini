@@ -1,0 +1,28 @@
+# Supabase credentials - NEVER commit this file
+config.js
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+npm-debug.log*
+
+# Node (in case anyone adds tooling later)
+node_modules/
+dist/
+build/
